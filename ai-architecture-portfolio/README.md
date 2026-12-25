@@ -2,7 +2,7 @@
 
 **AI Architecture Design - Capstone Project** (MLOps MENA Academy, instructor: Eng. Sameh Amin)
 **Domain:** Arabic Scanned-Document & Brochure Q&A - digital PDFs, scanned Arabic contracts and image-heavy brochures, with tiered OCR / Vision parsing and PDPL / privacy controls.
-**Author:** Mohamed I. Mohamed
+**Author:** Mahmoud Mohamed Rady
 
 > **Demo video (3-5 min):** `Sorry for didn't have enough time to do it`
 
