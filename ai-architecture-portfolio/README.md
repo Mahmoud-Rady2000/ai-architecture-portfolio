@@ -27,7 +27,7 @@
 | Data, Context & Capacity Sizing (20) | Section C | `poc/rag/chunking.py`, `ingestion.py`, `history.py` |
 | Security, Evals & Feedback Loop (20) | Section D | `poc/rag/safeguards.py`, `poc/run_evals.py`, `poc/evals/` |
 | Agentic-Ready Extension Hooks (10) | Section E | `poc/rag/tools.py`, `llm_gateway.py` |
-| Runnable PoC & Demo Video (15) | PoC note at the end of Section E | `poc/`, video link above |
+| Runnable PoC & Demo Video (15) | PoC note at the end of Section E | `poc/` |
 
 ## The architecture in one picture
 
