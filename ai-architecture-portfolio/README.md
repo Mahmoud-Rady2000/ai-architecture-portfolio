@@ -1,4 +1,4 @@
-# ai-architecture-portfolio
+# ai-architecture-portfolio (Capstone Project)
 
 **AI Architecture Design - Capstone Project** (MLOps MENA Academy, instructor: Eng. Sameh Amin)
 **Domain:** Arabic Scanned-Document & Brochure Q&A - digital PDFs, scanned Arabic contracts and image-heavy brochures, with tiered OCR / Vision parsing and PDPL / privacy controls.
