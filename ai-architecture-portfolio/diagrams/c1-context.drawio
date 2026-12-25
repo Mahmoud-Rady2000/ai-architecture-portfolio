@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="c1-context" name="C1 - System Context: Arabic Document Q&amp;A Bot">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="720" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;C1 - System Context: Arabic Document Q&amp;amp;A Bot&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontSize=17;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="20" y="8" width="1360" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="sys" value='&lt;b&gt;Arabic Document Q&amp;amp;A Bot&lt;/b&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;Answers questions about digital PDFs, scanned Arabic&lt;/font&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;contracts and image-heavy brochures, with document +&lt;/font&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;page citations, ACL filtering and PDPL controls&lt;/font&gt;' style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=12;fillColor=#1168bd;strokeColor=#0b4884;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="500" y="290" width="400" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="agent" value='&lt;b&gt;Sales / Support Agent&lt;/b&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;[Person] asks in Arabic or English&lt;/font&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;through the Agent Web App&lt;/font&gt;' style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=12;fillColor=#08427b;strokeColor=#052e56;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="60" y="90" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value='&lt;b&gt;Knowledge Admin&lt;/b&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;[Person] uploads and withdraws&lt;/font&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;documents, sets ACL per document&lt;/font&gt;' style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=12;fillColor=#08427b;strokeColor=#052e56;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="60" y="320" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="reviewer" value='&lt;b&gt;Human Reviewer&lt;/b&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;[Person] corrects low-confidence&lt;/font&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;OCR pages in the Review Queue&lt;/font&gt;' style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=12;fillColor=#08427b;strokeColor=#052e56;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="60" y="550" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="idp" value='&lt;b&gt;Identity Provider (SSO)&lt;/b&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;[External system] authenticates users,&lt;/font&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;supplies roles for RBAC / ACL&lt;/font&gt;' style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="90" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" value='&lt;b&gt;LLM Provider(s)&lt;/b&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;[External system] generation and vision&lt;/font&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;captions, reached only via the LLM Gateway&lt;/font&gt;' style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="320" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="dpo" value='&lt;b&gt;DPO / Compliance&lt;/b&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;[Person] audits access logs, handles&lt;/font&gt;&lt;br&gt;&lt;font style="font-size: 10px;"&gt;erasure requests and retention&lt;/font&gt;' style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fontSize=12;fillColor=#08427b;strokeColor=#052e56;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="550" width="250" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="question -&amp;gt; grounded answer&lt;br&gt;+ citations (doc, page)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#333333;fontColor=#333333;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0.0;entryDx=0;entryDy=0;endArrow=block;endFill=1;" edge="1" parent="1" source="agent" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="145" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="upload / withdraw&lt;br&gt;documents" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#333333;fontColor=#333333;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;" edge="1" parent="1" source="admin" target="sys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="approve or correct&lt;br&gt;flagged pages" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#333333;fontColor=#333333;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=1;" edge="1" parent="1" source="reviewer" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="validate token,&lt;br&gt;read roles (OIDC)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#333333;fontColor=#333333;exitX=0.75;exitY=0.0;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;" edge="1" parent="1" source="sys" target="idp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="145" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="PII-masked prompt&lt;br&gt;+ retrieved chunks" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#333333;fontColor=#333333;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;" edge="1" parent="1" source="sys" target="llm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="audit trail, erasure&lt;br&gt;by doc_id" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=10;labelBackgroundColor=#ffffff;strokeWidth=1.5;strokeColor=#333333;fontColor=#333333;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=1;" edge="1" parent="1" source="dpo" target="sys">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

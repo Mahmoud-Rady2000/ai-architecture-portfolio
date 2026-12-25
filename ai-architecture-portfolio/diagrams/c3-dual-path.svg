@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 990" width="1800" height="990" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="1800" height="990" fill="#ffffff"/>
+<defs>
+<marker id="a333333" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker>
+<marker id="a6c8ebf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6c8ebf"/></marker>
+<marker id="ab85450" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b85450"/></marker>
+</defs>
+<rect x="20" y="20" width="1760" height="330" fill="#fbfcfe" stroke="#6c8ebf" stroke-width="1.3"/>
+<rect x="20" y="20" width="1760" height="30" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.3"/>
+<text x="32" y="40" font-size="14" font-weight="700" fill="#222">PATH A - OFFLINE INGESTION FLOW  (batch job, triggered on upload / change)</text>
+<rect x="20" y="500" width="1760" height="470" fill="#fbfcfe" stroke="#82b366" stroke-width="1.3"/>
+<rect x="20" y="500" width="1760" height="30" fill="#d5e8d4" stroke="#82b366" stroke-width="1.3"/>
+<text x="32" y="520" font-size="14" font-weight="700" fill="#222">PATH B - ONLINE INFERENCE FLOW  (per request)</text>
+<rect x="440" y="548" width="1300" height="305" rx="6" fill="#F8FCF7" stroke="#666666" stroke-width="1.3" stroke-dasharray="8 4"/>
+<text x="452" y="567" font-size="12.5" font-weight="700" text-anchor="start" fill="#333">RAG Service</text>
+<rect x="50" y="70" width="200" height="70" rx="8" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.3"/>
+<text x="150.0" y="102.8" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">A1 - Digital PDF / Text</text>
+<text x="150.0" y="116.2" font-size="10" text-anchor="middle" fill="#000000">has a text layer</text>
+<rect x="50" y="160" width="200" height="70" rx="8" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.3"/>
+<text x="150.0" y="192.8" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">A1 - Scanned Arabic contracts</text>
+<text x="150.0" y="206.2" font-size="10" text-anchor="middle" fill="#000000">stamps, handwriting, RTL</text>
+<rect x="50" y="250" width="200" height="70" rx="8" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.3"/>
+<text x="150.0" y="282.8" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">A1 - Image-heavy brochures</text>
+<text x="150.0" y="296.2" font-size="10" text-anchor="middle" fill="#000000">tables and offers inside images</text>
+<path d="M300,145 a80.0,10 0 0,1 160,0 v90 a80.0,10 0 0,1 -160,0 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1.3"/>
+<path d="M300,145 a80.0,10 0 0,0 160,0" fill="none" stroke="#d6b656" stroke-width="1.3"/>
+<text x="380.0" y="189.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">A2 - Object Storage</text>
+<text x="380.0" y="202.5" font-size="10" text-anchor="middle" fill="#000000">raw files + extracted text</text>
+<text x="380.0" y="216.0" font-size="10" text-anchor="middle" fill="#000000">doc_id / version / hash</text>
+<rect x="560" y="110" width="230" height="160" rx="8" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.3"/>
+<text x="675.0" y="160.8" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">A3 - Tiered Parser</text>
+<text x="675.0" y="174.2" font-size="10" text-anchor="middle" fill="#000000">T1 text-layer extraction, no OCR</text>
+<text x="675.0" y="187.8" font-size="10" text-anchor="middle" fill="#000000">T2 Arabic OCR + page confidence</text>
+<text x="675.0" y="201.2" font-size="10" text-anchor="middle" fill="#000000">T3 Vision: pages below 0.85 and</text>
+<text x="675.0" y="214.8" font-size="10" text-anchor="middle" fill="#000000">brochure image captions</text>
+<text x="675.0" y="228.2" font-size="10" text-anchor="middle" fill="#000000">strips instruction-like text</text>
+<rect x="560" y="292" width="230" height="46" rx="8" fill="#fff5f5" stroke="#b85450" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="675.0" y="312.8" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">Review Queue (HITL)</text>
+<text x="675.0" y="326.2" font-size="10" text-anchor="middle" fill="#000000">confidence &lt; 0.60: reviewed, not indexed</text>
+<rect x="860" y="135" width="240" height="110" rx="8" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.3"/>
+<text x="980.0" y="174.2" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">A4 - Chunking &amp; Metadata Tagging</text>
+<text x="980.0" y="187.8" font-size="10" text-anchor="middle" fill="#000000">clause / paragraph chunks, size cap</text>
+<text x="980.0" y="201.2" font-size="10" text-anchor="middle" fill="#000000">doc_id, chunk_id, version, lang,</text>
+<text x="980.0" y="214.8" font-size="10" text-anchor="middle" fill="#000000">source_type, page, ACL</text>
+<rect x="1160" y="135" width="210" height="110" rx="8" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.3"/>
+<text x="1265.0" y="181.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">A5 - Embedding Service</text>
+<text x="1265.0" y="194.5" font-size="10" text-anchor="middle" fill="#000000">multi-worker CPU batches</text>
+<text x="1265.0" y="208.0" font-size="10" text-anchor="middle" fill="#000000">pinned multilingual model</text>
+<rect x="1430" y="60" width="325" height="150" rx="4" fill="#FFFDE7" stroke="#d6b656"/>
+<text x="1440" y="80" font-size="11.5" font-weight="700" fill="#333">Sync rule (doc_id + content hash)</text>
+<text x="1440" y="97" font-size="11" fill="#333">- New file: ingest</text>
+<text x="1440" y="114" font-size="11" fill="#333">- Hash changed: delete vectors where doc_id = X,</text>
+<text x="1440" y="131" font-size="11" fill="#333">   then upsert the new version</text>
+<text x="1440" y="148" font-size="11" fill="#333">- File removed: delete by doc_id (immediate)</text>
+<text x="1440" y="165" font-size="11" fill="#333">- Unchanged: skipped, no OCR or embedding cost</text>
+<rect x="40" y="372" width="640" height="100" rx="4" fill="#fafafa" stroke="#cccccc"/>
+<text x="50" y="392" font-size="11.5" font-weight="700" fill="#333">Legend</text>
+<text x="50" y="409" font-size="11" fill="#333">Solid arrow = data flow.  Blue dashed = same embedding model and version on both paths.</text>
+<text x="50" y="426" font-size="11" fill="#333">Red dashed = short-circuit or block: the request never reaches the Vector DB or the LLM.</text>
+<text x="50" y="443" font-size="11" fill="#333">Red boxes = safeguards.  Yellow = storage.  Purple = LLM.  Grey = external.</text>
+<rect x="875" y="388" width="180" height="80" rx="8" fill="#ffffff" stroke="#6c8ebf" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="965.0" y="419.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">Embedding model</text>
+<text x="965.0" y="432.5" font-size="10" text-anchor="middle" fill="#000000">one model, one pinned version</text>
+<text x="965.0" y="446.0" font-size="10" text-anchor="middle" fill="#000000">used by A5 and B5</text>
+<path d="M1140,382 a90.0,10 0 0,1 180,0 v92 a90.0,10 0 0,1 -180,0 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1.3"/>
+<path d="M1140,382 a90.0,10 0 0,0 180,0" fill="none" stroke="#d6b656" stroke-width="1.3"/>
+<text x="1230.0" y="427.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">A6 / B6 - Vector DB (Qdrant)</text>
+<text x="1230.0" y="440.5" font-size="10" text-anchor="middle" fill="#000000">vectors + metadata payload</text>
+<text x="1230.0" y="454.0" font-size="10" text-anchor="middle" fill="#000000">shared by both paths</text>
+<rect x="1350" y="392" width="180" height="76" rx="8" fill="#f5f5f5" stroke="#666666" stroke-width="1.3"/>
+<text x="1440.0" y="421.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">LLM Provider(s)</text>
+<text x="1440.0" y="434.5" font-size="10" text-anchor="middle" fill="#000000">primary + fallback</text>
+<text x="1440.0" y="448.0" font-size="10" text-anchor="middle" fill="#000000">external</text>
+<rect x="50" y="630" width="150" height="90" rx="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.3"/>
+<text x="125.0" y="672.8" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B1 - Agent Web App</text>
+<text x="125.0" y="686.2" font-size="10" text-anchor="middle" fill="#000000">sales / support agent</text>
+<rect x="240" y="630" width="150" height="90" rx="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.3"/>
+<text x="315.0" y="672.8" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B2 - Backend Service</text>
+<text x="315.0" y="686.2" font-size="10" text-anchor="middle" fill="#000000">auth, session, rate limit</text>
+<path d="M240,760 a75.0,10 0 0,1 150,0 v75 a75.0,10 0 0,1 -150,0 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1.3"/>
+<path d="M240,760 a75.0,10 0 0,0 150,0" fill="none" stroke="#d6b656" stroke-width="1.3"/>
+<text x="315.0" y="796.5" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">Conversation Store</text>
+<text x="315.0" y="810.0" font-size="10" text-anchor="middle" fill="#000000">PostgreSQL: history,</text>
+<text x="315.0" y="823.5" font-size="10" text-anchor="middle" fill="#000000">summaries, approvals</text>
+<rect x="460" y="630" width="170" height="90" rx="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.3"/>
+<text x="545.0" y="666.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B3 - Intent Gate</text>
+<text x="545.0" y="679.5" font-size="10" text-anchor="middle" fill="#000000">query parsing: in-scope /</text>
+<text x="545.0" y="693.0" font-size="10" text-anchor="middle" fill="#000000">small talk / off-topic</text>
+<rect x="670" y="630" width="170" height="90" rx="8" fill="#f8cecc" stroke="#b85450" stroke-width="1.3"/>
+<text x="755.0" y="666.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B4 - Input Safeguard</text>
+<text x="755.0" y="679.5" font-size="10" text-anchor="middle" fill="#000000">prompt-injection block</text>
+<text x="755.0" y="693.0" font-size="10" text-anchor="middle" fill="#000000">+ PII masking</text>
+<rect x="880" y="630" width="170" height="90" rx="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.3"/>
+<text x="965.0" y="666.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B5 - Query Embedding</text>
+<text x="965.0" y="679.5" font-size="10" text-anchor="middle" fill="#000000">same model as ingestion,</text>
+<text x="965.0" y="693.0" font-size="10" text-anchor="middle" fill="#000000">history-aware rewrite</text>
+<rect x="1090" y="630" width="170" height="90" rx="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.3"/>
+<text x="1175.0" y="666.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B6 - Retrieval + Reranking</text>
+<text x="1175.0" y="679.5" font-size="10" text-anchor="middle" fill="#000000">top-20, rerank, top-5;</text>
+<text x="1175.0" y="693.0" font-size="10" text-anchor="middle" fill="#000000">abstain below threshold</text>
+<rect x="1300" y="630" width="170" height="90" rx="8" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.3"/>
+<text x="1385.0" y="666.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B7 - LLM Generation</text>
+<text x="1385.0" y="679.5" font-size="10" text-anchor="middle" fill="#000000">document-only, cited,</text>
+<text x="1385.0" y="693.0" font-size="10" text-anchor="middle" fill="#000000">'I don't know'</text>
+<rect x="1510" y="630" width="170" height="90" rx="8" fill="#f8cecc" stroke="#b85450" stroke-width="1.3"/>
+<text x="1595.0" y="666.0" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B8 - Output Safeguard</text>
+<text x="1595.0" y="679.5" font-size="10" text-anchor="middle" fill="#000000">PII masking +</text>
+<text x="1595.0" y="693.0" font-size="10" text-anchor="middle" fill="#000000">grounding / citation check</text>
+<rect x="1300" y="566" width="170" height="40" rx="8" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.3"/>
+<text x="1385.0" y="583.8" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">LLM Gateway</text>
+<text x="1385.0" y="597.2" font-size="10" text-anchor="middle" fill="#000000">routing, fallback, token accounting</text>
+<rect x="460" y="770" width="380" height="65" rx="8" fill="#fff5f5" stroke="#b85450" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="650.0" y="800.2" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">Short-circuit reply - no Vector DB, no LLM call</text>
+<text x="650.0" y="813.8" font-size="10" text-anchor="middle" fill="#000000">greeting template / off-topic refusal / blocked-input message</text>
+<rect x="240" y="880" width="150" height="55" rx="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.3"/>
+<text x="315.0" y="905.2" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">B9 - Response</text>
+<text x="315.0" y="918.8" font-size="10" text-anchor="middle" fill="#000000">answer + citations (doc, page)</text>
+<polyline points="250,105 275,105 275,165 300,165" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="250,195 300,195" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="250,285 275,285 275,225 300,225" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="460,190 560,190" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="675,270 675,292" fill="none" stroke="#b85450" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ab85450)"/>
+<polyline points="790,190 860,190" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="1100,190 1160,190" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="1265,245 1265,378" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="1180,245 1180,290 1010,290 1010,388" fill="none" stroke="#6c8ebf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="965,468 965,630" fill="none" stroke="#6c8ebf" stroke-width="1.5" stroke-dasharray="6 4"/>
+<polyline points="200,675 240,675" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="315,720 315,756" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)" marker-start="url(#a333333)"/>
+<polyline points="390,675 460,675" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="630,675 670,675" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="840,675 880,675" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="1050,675 1090,675" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="1260,675 1300,675" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="1470,675 1510,675" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="1175,630 1175,484" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)" marker-start="url(#a333333)"/>
+<polyline points="1385,630 1385,606" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)" marker-start="url(#a333333)"/>
+<polyline points="1430,566 1430,468" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)" marker-start="url(#a333333)"/>
+<polyline points="545,720 545,770" fill="none" stroke="#b85450" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ab85450)"/>
+<polyline points="755,720 755,770" fill="none" stroke="#b85450" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ab85450)"/>
+<polyline points="1595,720 1595,921 390,921" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<polyline points="498,835 498,894 390,894" fill="none" stroke="#b85450" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ab85450)"/>
+<polyline points="240,907 125,907 125,720" fill="none" stroke="#333333" stroke-width="1.5" marker-end="url(#a333333)"/>
+<rect x="470.9" y="176.0" width="78.2" height="28.0" fill="#ffffff" opacity="0.92"/>
+<text x="510.0" y="187.0" font-size="10" text-anchor="middle" fill="#333333">new / changed</text>
+<text x="510.0" y="199.5" font-size="10" text-anchor="middle" fill="#333333">files only</text>
+<rect x="1196.2" y="298.0" width="137.6" height="28.0" fill="#ffffff" opacity="0.92"/>
+<text x="1265" y="309.0" font-size="10" text-anchor="middle" fill="#333333">upsert vectors + payload</text>
+<text x="1265" y="321.5" font-size="10" text-anchor="middle" fill="#333333">delete by doc_id</text>
+<rect x="1090.0" y="576.0" width="170.0" height="28.0" fill="#ffffff" opacity="0.92"/>
+<text x="1175" y="587.0" font-size="10" text-anchor="middle" fill="#333333">query vector + ACL filter (up)</text>
+<text x="1175" y="599.5" font-size="10" text-anchor="middle" fill="#333333">top-K chunks (down)</text>
+<rect x="508.6" y="731.0" width="72.8" height="28.0" fill="#ffffff" opacity="0.92"/>
+<text x="545.0" y="742.0" font-size="10" text-anchor="middle" fill="#b85450">small talk /</text>
+<text x="545.0" y="754.5" font-size="10" text-anchor="middle" fill="#b85450">off-topic</text>
+<rect x="732.1" y="737.2" width="45.8" height="15.5" fill="#ffffff" opacity="0.92"/>
+<text x="755.0" y="748.2" font-size="10" text-anchor="middle" fill="#b85450">blocked</text>
+<rect x="923.1" y="913.2" width="153.8" height="15.5" fill="#ffffff" opacity="0.92"/>
+<text x="1000" y="924.2" font-size="10" text-anchor="middle" fill="#333333">grounded answer + citations</text>
+<rect x="392.4" y="868.2" width="105.2" height="15.5" fill="#ffffff" opacity="0.92"/>
+<text x="445" y="879.2" font-size="10" text-anchor="middle" fill="#b85450">template / refusal</text>
+</svg>

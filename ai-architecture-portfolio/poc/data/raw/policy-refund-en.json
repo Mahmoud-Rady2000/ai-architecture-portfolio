@@ -1,0 +1,20 @@
+{
+  "doc_id": "policy-refund-en",
+  "title": "Refund and Cancellation Policy v3",
+  "source_type": "digital_pdf",
+  "acl": [
+    "sales",
+    "support",
+    "legal"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "text_layer": "Refund and Cancellation Policy, version 3.\n\n1. Refund window. Customers may request a full refund within 14 days of activation, provided that data usage has not exceeded 5 GB.\n\n2. Processing time. Approved refunds are returned to the original payment method within 7 to 10 business days."
+    },
+    {
+      "page": 2,
+      "text_layer": "3. Non-refundable items. Installation fees and promotional devices are non-refundable.\n\n4. Escalation. Refund requests above 5,000 SAR require approval from the regional finance manager."
+    }
+  ]
+}
